@@ -8,3 +8,4 @@ players = {
 
 def add_points(name, points):
     players[name] = players.get(name, 0) + points
+    print(f"{name} ойыншысына {points} ұпай қосылды. Барлығы: {players[name]}")
